@@ -266,6 +266,19 @@ const projects = [
       "https://github.com/HugoAguayo2006/Proyecto_Frenos_Magneticos/blob/main/Entrega_final/caida_im%C3%A1n.mp4",
     repositoryLink: "https://github.com/HugoAguayo2006/Proyecto_Frenos_Magneticos",
   },
+  {
+    id: 21,
+    title: "Airport Simulator",
+    category: "Software",
+    tech: "C++ / OOP",
+    year: "2024",
+    status: "Completed",
+    description:
+      "Turn-by-turn airport simulation in C++ for practicing object-oriented programming. It models airspace, landing and takeoff runways, changing weather, airplane movement and repairs, with occasional UFO sightings.",
+    image: "/images/proyectos/airport-simulator.webp",
+    imageAlt: "Airport with airplanes on the runways at dusk",
+    repositoryLink: "https://github.com/HugoAguayo2006/airport_simulator",
+  },
 ];
 
 export default function Projects() {
